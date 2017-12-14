@@ -20,7 +20,7 @@
 </td>
 <td>
     1. Rularea programului.
-    2. Rostirea comenzii vocale "**say time**".
+    2. Rostirea comenzii vocale "<b>say time</b>".
 
 </td>
 <td>
