@@ -15,10 +15,10 @@
 </tr>
 <tr>
 <td>
-    Afisare harta cu mai multe drumuri.
-</td>x
+    Nicio comandă vocală nu este introdusă timp de 5 minute.
+</td>
 <td>
-    Intrare in joc si vizualizare harta.
+    Rularea programului fara rostirea unei comenzi vocale
 </td>
 <td>
     Afisare harta cu drumuri marcate diferit față de restul decorului
