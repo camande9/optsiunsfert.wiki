@@ -19,7 +19,7 @@
     Funcții de sistem: <b>afișarea datei și orei locale</b>.
 </td>
 <td>
-    1. Rularea programului.
+    1. Rularea programului <br>
     2. Rostirea comenzii vocale "<b>say time</b>".
 
 </td>
@@ -36,7 +36,7 @@
     Funcții de sistem: <b>afișarea gradului de încărcare al bateriei</b>. (cu bateria în laptop)
 </td>
 <td>
-    1. Rularea programului.
+    1. Rularea programului. <br>
     2. Rostirea comenzii vocale "<b>get battery status</b>".
 
 </td>
@@ -53,7 +53,7 @@
     Funcții de sistem: <b>afișarea gradului de încărcare al bateriei</b>. (fără baterie în laptop)
 </td>
 <td>
-    1. Rularea programului.
+    1. Rularea programului. <br>
     2. Rostirea comenzii vocale "<b>get battery status</b>".
 
 </td>
