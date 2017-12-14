@@ -16,7 +16,7 @@
 
 <tr>
 <td>
-    Funcții de sistem: **afișarea datei și orei locale**.
+    Funcții de sistem: <b>afișarea datei și orei locale</b>.
 </td>
 <td>
     1. Rularea programului.
@@ -33,11 +33,11 @@
 
 <tr>
 <td>
-    Funcții de sistem: **afișarea gradului de încărcare al bateriei**. (cu bateria în laptop)
+    Funcții de sistem: <b>afișarea gradului de încărcare al bateriei</b>. (cu bateria în laptop)
 </td>
 <td>
     1. Rularea programului.
-    2. Rostirea comenzii vocale "**get battery status**".
+    2. Rostirea comenzii vocale "<b>get battery status</b>".
 
 </td>
 <td>
@@ -50,11 +50,11 @@
 
 <tr>
 <td>
-    Funcții de sistem: **afișarea gradului de încărcare al bateriei**. (fără baterie în laptop)
+    Funcții de sistem: <b>afișarea gradului de încărcare al bateriei</b>. (fără baterie în laptop)
 </td>
 <td>
     1. Rularea programului.
-    2. Rostirea comenzii vocale "**get battery status**".
+    2. Rostirea comenzii vocale "<b>get battery status</b>".
 
 </td>
 <td>
