@@ -18,10 +18,10 @@
     Nicio comandă vocală nu este introdusă timp de 5 minute.
 </td>
 <td>
-    Rularea programului fara rostirea unei comenzi vocale
+    Rularea programului fără rostirea unei comenzi vocale timp de 5 minute.
 </td>
 <td>
-    Afisare harta cu drumuri marcate diferit față de restul decorului
+    Nicio comanda nu este executată.
 </td>
 <td>
     Da
