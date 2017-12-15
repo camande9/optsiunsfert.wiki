@@ -486,10 +486,10 @@
 
 </td>
 <td>
-    Aplicatia Image Viewer este deschisa.
+    O instanta a aplicatiei Image Viewer este deschisa.
 </td>
 <td>
-    Da
+    Nu
 </td>
 </tr>
 
