@@ -129,7 +129,7 @@
 <tr>
 <td>7</td>
 <td>
-    Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
+    Funcții de control aplicații: <b>deschiderea și închiderea aplicației File Manager</b>.
 </td>
 <td>
     1. Rularea programului. <br>
@@ -138,7 +138,7 @@
 
 </td>
 <td>
-    Aplicația File Manager este deschisă, iar la rostirea celei de-a doua comenzi este inchisă.
+    Aplicația File Manager este deschisă, iar la rostirea celei de-a doua comenzi este închisă.
 </td>
 <td>
     Da
@@ -156,7 +156,7 @@
 
 </td>
 <td>
-    Nicio acțiune n
+    Nicio acțiune nu este executată și programul continuă să meargă fără erori.
 </td>
 <td>
     Da
@@ -166,25 +166,7 @@
 <tr>
 <td>9</td>
 <td>
-    Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
-</td>
-<td>
-    1. Rularea programului. <br>
-2. Rostirea comenzii vocale "<b>close file manager</b>".
-
-</td>
-<td>
-    Nicio acțiune n
-</td>
-<td>
-    Da
-</td>
-</tr>
-
-<tr>
-<td>9</td>
-<td>
-    Funcții de control aplicații: <b>dechiderea aplicației Music Player</b>.
+    Funcții de control aplicații: <b>dechiderea unei instanțe a aplicației Music Player</b>.
 </td>
 <td>
     1. Rularea programului. <br>
@@ -195,21 +177,19 @@
     Aplicația Music Player este deschisă.
 </td>
 <td>
-    Da
+    [N/A]
 </td>
 </tr>
-
 
 <tr>
 <td>10</td>
 <td>
-    Funcții de control aplicații: <b>dechiderea aplicației Music Player</b>.
+    Funcții de control aplicații: <b>deschiderea a două instanțe a aplicației Music Player</b>
 </td>
 <td>
     1. Rularea programului. <br>
-2. Rostirea comenzii vocale "<b>open music player</b>".
+    2. Rostirea comenzii vocale "<b>open music player</b>". <br>
 3. Rostirea comenzii vocale "<b>open music player</b>".
-
 
 </td>
 <td>
@@ -219,6 +199,44 @@
     [N/A]
 </td>
 </tr>
+
+<tr>
+<td>11</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea și închiderea aplicației Music Player</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+    2. Rostirea comenzii vocale "<b>open music player</b>". <br>
+3. Rostirea comenzii vocale "<b>close music player</b>".
+
+</td>
+<td>
+    Aplicația Music Player este deschisă, iar la rostirea celei de-a doua comenzi este închisă.
+</td>
+<td>
+    [N/A]
+</td>
+</tr>
+
+<tr>
+<td>12</td>
+<td>
+    Funcții de control aplicații: <b>închiderea aplicației Music Player</b>.
+</td>
+<td>
+    1. Rularea programului. </br>
+2. Rostirea comenzii vocale "<b>close music player</b>".
+
+</td>
+<td>
+    Nicio acțiune nu este executată și programul continuă să meargă fără erori.
+</td>
+<td>
+    [N/A]
+</td>
+</tr>
+
 
 <tr>
 <td>15</td>
