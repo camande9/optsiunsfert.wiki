@@ -1,6 +1,9 @@
 <table>
 <tr>
 <td align="center">
+<b\>#
+</td>
+<td align="center">
   <b\>Test  
 </td>
 <td align="center">
@@ -15,6 +18,7 @@
 </tr>
 
 <tr>
+<td>1</td>
 <td>
     Funcții de sistem: <b>afișarea datei și orei locale</b>.
 </td>
@@ -32,6 +36,7 @@
 </tr>
 
 <tr>
+<td>2</td>
 <td>
     Funcții de sistem: <b>afișarea gradului de încărcare al bateriei</b>. (cu bateria în laptop)
 </td>
@@ -49,6 +54,7 @@
 </tr>
 
 <tr>
+<td>3</td>
 <td>
     Funcții de sistem: <b>afișarea gradului de încărcare al bateriei</b>. (fără baterie în laptop)
 </td>
@@ -66,6 +72,7 @@
 </tr>
 
 <tr>
+<td>4</td>
 <td>
     Funcții de sistem: <b>afișarea conexiunii la Internet și a adresei IP</b>.
 </td>
@@ -83,6 +90,7 @@
 </tr>
 
 <tr>
+<td>5</td>
 <td>
     Funcții de sistem: <b>afișarea conexiunii la Internet și a adresei IP</b>.
 </td>
@@ -100,6 +108,7 @@
 </tr>
 
 <tr>
+<td>6</td>
 <td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
 </td>
