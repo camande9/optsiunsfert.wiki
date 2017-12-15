@@ -460,7 +460,7 @@
 <tr>
 <td>25</td>
 <td>
-    Funcții de navigare pe internet: <b>redarea unui videoclip pe youtube dintr-o lista prestabilita cu specificarea numarului</b>.
+    Funcții de navigare pe internet: <b>redarea unui videoclip pe youtube dintr-o lista prestabilita cu specificarea numarului videoclipului</b>.
 </td>
 <td>
     1. Rularea programului. <br>
@@ -469,6 +469,80 @@
 </td>
 <td>
     Redarea unui videoclip.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>26</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea unei instanțe a aplicației Image Viewer.</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>open image viewer</b>".
+
+</td>
+<td>
+    Aplicatia Image Viewer este deschisa.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>27</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea a două instanțe a aplicației Image Viewer.</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>open image viewer</b>". <br>
+3. Rostirea comenzii vocale "<b>open image viewer</b>".
+
+</td>
+<td>
+    Doua aplicatii Image Viewer sunt deschise succesiv.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>28</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea si inchiderea a aplicației Image Viewer.</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>open image viewer</b>". <br>
+3. Rostirea comenzii vocale "<b>close image viewer</b>".
+
+</td>
+<td>
+    Aplicația Image Viewer este deschisă, iar la rostirea celei de-a doua comenzi este închisă.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>28</td>
+<td>
+    Funcții de control aplicații: <b>inchiderea aplicației Image Viewer.</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>close image viewer</b>".
+
+</td>
+<td>
+    Nicio acțiune nu este executată și programul continuă să meargă fără erori.
 </td>
 <td>
     Da
