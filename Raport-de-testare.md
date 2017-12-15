@@ -240,15 +240,15 @@
 <tr>
 <td>9</td>
 <td>
-    Funcții de control aplicații: <b>dechiderea unei instanțe a aplicației Music Player</b>.
+    Funcții de control aplicații: <b>dechiderea unui browser</b>.
 </td>
 <td>
     1. Rularea programului. <br>
-3. Rostirea comenzii vocale "<b>open music player</b>".
+3. Rostirea comenzii vocale "<b>open browser</b>".
 
 </td>
 <td>
-    Aplicația Music Player este deschisă.
+    Firefox este deschis.
 </td>
 <td>
     [N/A]
@@ -258,16 +258,16 @@
 <tr>
 <td>10</td>
 <td>
-    Funcții de control aplicații: <b>deschiderea a două instanțe a aplicației Music Player</b>
+    Funcții de control aplicații: <b>deschiderea a două browsere</b>
 </td>
 <td>
     1. Rularea programului. <br>
-    2. Rostirea comenzii vocale "<b>open music player</b>". <br>
-3. Rostirea comenzii vocale "<b>open music player</b>".
+    2. Rostirea comenzii vocale "<b>open browser</b>". <br>
+3. Rostirea comenzii vocale "<b>open browser</b>".
 
 </td>
 <td>
-    Două aplicații Music Player sunt deschise succesiv.
+    Două browsere sunt deschise succesiv.
 </td>
 <td>
     [N/A]
@@ -277,16 +277,16 @@
 <tr>
 <td>11</td>
 <td>
-    Funcții de control aplicații: <b>deschiderea și închiderea aplicației Music Player</b>.
+    Funcții de control aplicații: <b>deschiderea și închiderea browserului</b>.
 </td>
 <td>
     1. Rularea programului. <br>
-    2. Rostirea comenzii vocale "<b>open music player</b>". <br>
-3. Rostirea comenzii vocale "<b>close music player</b>".
+    2. Rostirea comenzii vocale "<b>open browser</b>". <br>
+3. Rostirea comenzii vocale "<b>close browser</b>".
 
 </td>
 <td>
-    Aplicația Music Player este deschisă, iar la rostirea celei de-a doua comenzi este închisă.
+    Firefox este deschis, iar la rostirea celei de-a doua comenzi este închis.
 </td>
 <td>
     [N/A]
@@ -296,11 +296,11 @@
 <tr>
 <td>12</td>
 <td>
-    Funcții de control aplicații: <b>închiderea aplicației Music Player</b>.
+    Funcții de control aplicații: <b>închiderea browserului</b>.
 </td>
 <td>
     1. Rularea programului. </br>
-2. Rostirea comenzii vocale "<b>close music player</b>".
+2. Rostirea comenzii vocale "<b>close browser</b>".
 
 </td>
 <td>
