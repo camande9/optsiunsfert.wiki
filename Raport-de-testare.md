@@ -421,6 +421,23 @@
 </td>
 </tr>
 
+<tr>
+<td>23</td>
+<td>
+    Funcții de navigare pe internet: <b>autentificare email si numarul de email-uri din inbox</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>get inbox</b>".
+
+</td>
+<td>
+    Autentificare reusita si afisarea numarului de email-uri din inbox.
+</td>
+<td>
+    Nu
+</td>
+</tr>
 
 <tr>
 <td>15</td>
