@@ -92,7 +92,7 @@
 <tr>
 <td>5</td>
 <td>
-    Funcții de control aplicații: <b>deschidere File Manager</b>.
+    Funcții de control aplicații: <b>deschidere o instanță File Manager</b>
 </td>
 <td>
     1. Rularea programului. <br>
@@ -110,7 +110,7 @@
 <tr>
 <td>6</td>
 <td>
-    Funcții de control aplicații: <b>deschidere două File Manager</b>.
+    Funcții de control aplicații: <b>deschidere două instanțe File Manager</b>
 </td>
 <td>
     1. Rularea programului. <br>
