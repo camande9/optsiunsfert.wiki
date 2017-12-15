@@ -385,6 +385,42 @@
 </tr>
 
 
+<tr>
+<td>21</td>
+<td>
+    Funcții de navigare pe internet: <b>vremea fara specificarea orasului</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>wheater</b>".
+
+</td>
+<td>
+    Afisarea unui mesaj de notificare: "Please specify the city"
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>22</td>
+<td>
+    Funcții de navigare pe internet: <b>vremea in anumite orase</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>wheater "nume_oras"</b>".
+
+</td>
+<td>
+    Afisare stare vreme pentru orasul respectiv.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
 
 <tr>
 <td>15</td>
