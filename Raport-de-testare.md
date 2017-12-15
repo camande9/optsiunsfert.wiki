@@ -238,7 +238,7 @@
 </tr>
 
 <tr>
-<td>9</td>
+<td>13</td>
 <td>
     Funcții de control aplicații: <b>dechiderea unui browser</b>.
 </td>
@@ -256,7 +256,7 @@
 </tr>
 
 <tr>
-<td>10</td>
+<td>14</td>
 <td>
     Funcții de control aplicații: <b>deschiderea a două browsere</b>
 </td>
@@ -275,7 +275,7 @@
 </tr>
 
 <tr>
-<td>11</td>
+<td>15</td>
 <td>
     Funcții de control aplicații: <b>deschiderea și închiderea browserului</b>.
 </td>
@@ -294,12 +294,12 @@
 </tr>
 
 <tr>
-<td>12</td>
+<td>16</td>
 <td>
     Funcții de control aplicații: <b>închiderea browserului</b>.
 </td>
 <td>
-    1. Rularea programului. </br>
+    1. Rularea programului. <br>
 2. Rostirea comenzii vocale "<b>close browser</b>".
 
 </td>
