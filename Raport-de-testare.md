@@ -348,6 +348,42 @@
 </td>
 </tr>
 
+<tr>
+<td>19</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea camerei web</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>picture</b>".
+
+</td>
+<td>
+    Webcam-ul este deschis.
+</td>
+<td>
+    Nu
+</td>
+</tr>
+
+<tr>
+<td>20</td>
+<td>
+    Funcții de control aplicații: <b>realizarea unei fotografii</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>take picture</b>".
+
+</td>
+<td>
+    Fotografia este realizata.
+</td>
+<td>
+    Nu
+</td>
+</tr>
+
 
 
 <tr>
