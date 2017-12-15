@@ -151,7 +151,7 @@
     Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
 </td>
 <td>
-    1. Rularea programului. </br>
+    1. Rularea programului. <br>
 2. Rostirea comenzii vocale "<b>close file manager</b>".
 
 </td>
@@ -166,11 +166,11 @@
 <tr>
 <td>9</td>
 <td>
-    Funcții de control aplicații: <b>dechiderea unei instanțe a aplicației Music Player</b>.
+    Funcții de control aplicații: <b>deschiderea unei instanțe a aplicației Music Player</b>.
 </td>
 <td>
     1. Rularea programului. <br>
-3. Rostirea comenzii vocale "<b>open music player</b>".
+2. Rostirea comenzii vocale "<b>open music player</b>".
 
 </td>
 <td>
@@ -225,7 +225,7 @@
     Funcții de control aplicații: <b>închiderea aplicației Music Player</b>.
 </td>
 <td>
-    1. Rularea programului. </br>
+    1. Rularea programului. <br>
 2. Rostirea comenzii vocale "<b>close music player</b>".
 
 </td>
@@ -240,11 +240,11 @@
 <tr>
 <td>13</td>
 <td>
-    Funcții de control aplicații: <b>dechiderea unui browser</b>.
+    Funcții de control aplicații: <b>deschiderea unui browser</b>.
 </td>
 <td>
     1. Rularea programului. <br>
-3. Rostirea comenzii vocale "<b>open browser</b>".
+2. Rostirea comenzii vocale "<b>open browser</b>".
 
 </td>
 <td>
