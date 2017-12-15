@@ -348,6 +348,43 @@
 </td>
 </tr>
 
+<tr>
+<td>18</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea unui joc Solitaire</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>game</b>".
+
+</td>
+<td>
+    Jocul Solitaire este deschis.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>19</td>
+<td>
+    Funcții de control aplicații: <b>deschiderea a doua jocuri Solitaire</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>game</b>". <br>
+3. Rostirea comenzii vocale "<b>game</b>". <br>
+
+</td>
+<td>
+    Doua jocuri Solitaire se deschid.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
 
 
 <tr>
