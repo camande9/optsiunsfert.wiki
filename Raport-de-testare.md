@@ -110,7 +110,7 @@
 <tr>
 <td>6</td>
 <td>
-    Funcții de control aplicații: <b>deschidere File Manager</b>.
+    Funcții de control aplicații: <b>deschidere două File Manager</b>.
 </td>
 <td>
     1. Rularea programului. <br>
@@ -127,7 +127,62 @@
 </tr>
 
 <tr>
-<td>6</td>
+<td>7</td>
+<td>
+    Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+    2. Rostirea comenzii vocale "<b>open file manager</b>".
+3. Rostirea comenzii vocale "<b>close file manager</b>".
+
+</td>
+<td>
+    Aplicația File Manager este deschisă, iar la rostirea celei de-a doua comenzi este inchisă.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>
+    Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+3. Rostirea comenzii vocale "<b>close file manager</b>".
+
+</td>
+<td>
+    Nicio acțiune n
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>
+    Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+3. Rostirea comenzii vocale "<b>close file manager</b>".
+
+</td>
+<td>
+    Nicio acțiune n
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>15</td>
 <td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
 </td>
