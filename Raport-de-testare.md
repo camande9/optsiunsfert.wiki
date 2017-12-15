@@ -67,6 +67,40 @@
 
 <tr>
 <td>
+    Funcții de sistem: <b>afișarea conexiunii la Internet și a adresei IP</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+    2. Rostirea comenzii vocale "<b>connection</b>".
+
+</td>
+<td>
+     Textul "Connected to <IP>" este afișat.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>
+    Funcții de sistem: <b>afișarea conexiunii la Internet și a adresei IP</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+    2. Rostirea comenzii vocale "<b>connection</b>".
+
+</td>
+<td>
+    Textul "Connected to <IP>" este afișat.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
 </td>
 <td>
