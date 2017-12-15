@@ -440,6 +440,42 @@
 </tr>
 
 <tr>
+<td>24</td>
+<td>
+    Funcții de navigare pe internet: <b>redarea unui videoclip pe youtube dintr-o lista prestabilita</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>song number</b>".
+
+</td>
+<td>
+    Redarea unui videoclip.
+</td>
+<td>
+    Nu
+</td>
+</tr>
+
+<tr>
+<td>25</td>
+<td>
+    Funcții de navigare pe internet: <b>redarea unui videoclip pe youtube dintr-o lista prestabilita cu specificarea numarului</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>song number "numar_videoclip"</b>".
+
+</td>
+<td>
+    Redarea unui videoclip.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
 <td>15</td>
 <td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
