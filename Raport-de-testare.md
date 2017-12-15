@@ -478,7 +478,7 @@
 <tr>
 <td>26</td>
 <td>
-    Funcții de control aplicații: <b>deschiderea unei instanțe a aplicației Image Viewer.</b>.
+    Funcții de control aplicații: <b>deschiderea unei instanțe a aplicației Image Viewer.</b>
 </td>
 <td>
     1. Rularea programului. <br>
@@ -496,7 +496,7 @@
 <tr>
 <td>27</td>
 <td>
-    Funcții de control aplicații: <b>deschiderea a două instanțe a aplicației Image Viewer.</b>.
+    Funcții de control aplicații: <b>deschiderea a două instanțe a aplicației Image Viewer.</b>
 </td>
 <td>
     1. Rularea programului. <br>
@@ -515,7 +515,7 @@
 <tr>
 <td>28</td>
 <td>
-    Funcții de control aplicații: <b>deschiderea si inchiderea a aplicației Image Viewer.</b>.
+    Funcții de control aplicații: <b>deschiderea si inchiderea a aplicației Image Viewer.</b>
 </td>
 <td>
     1. Rularea programului. <br>
@@ -532,9 +532,9 @@
 </tr>
 
 <tr>
-<td>28</td>
+<td>29</td>
 <td>
-    Funcții de control aplicații: <b>inchiderea aplicației Image Viewer.</b>.
+    Funcții de control aplicații: <b>inchiderea aplicației Image Viewer.</b>
 </td>
 <td>
     1. Rularea programului. <br>
