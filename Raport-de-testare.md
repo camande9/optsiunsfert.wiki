@@ -603,10 +603,44 @@
 </td>
 </tr>
 
+<tr>
+<td>33</td>
+<td>
+    Funcții de control aplicatii: <b>deschiderea calculatorului</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>calculus</b>".
 
+</td>
+<td>
+    Deschidere calculator.
+</td>
+<td>
+    Da
+</td>
+</tr>
 
 <tr>
-<td>15</td>
+<td>34</td>
+<td>
+    Funcții de control aplicatii: <b>deschiderea calendar</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>calendar</b>".
+
+</td>
+<td>
+    Deschidere calendar.
+</td>
+<td>
+    Nu
+</td>
+</tr>
+
+<tr>
+<td>35</td>
 <td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
 </td>
