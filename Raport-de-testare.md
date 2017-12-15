@@ -550,6 +550,98 @@
 </tr>
 
 <tr>
+<td>21</td>
+<td>
+    Funcții de navigare pe internet: <b>vremea fara specificarea orasului</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>wheater</b>".
+
+</td>
+<td>
+    Afisarea unui mesaj de notificare: "Please specify the city"
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>30</td>
+<td>
+    Funcții de navigare pe internet: <b>preluare nume prieteni de pe contul de facebook</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>get facebook friends</b>".
+
+</td>
+<td>
+    Afisare numelor tuturor prietenilor de pe facebook.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>30</td>
+<td>
+    Funcții de navigare pe internet: <b>preluare nume prieteni din contul de facebook</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>get facebook friends</b>".
+
+</td>
+<td>
+    Afisare numelor tuturor prietenilor de pe facebook.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>31</td>
+<td>
+    Funcții de navigare pe internet: <b>preluare link-uri fotografii din propriul cont de facebook</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>get my facebook photos</b>".
+
+</td>
+<td>
+    Afisare link-uri ale pozelor din contul de facebook.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+<tr>
+<td>32</td>
+<td>
+    Funcții de navigare pe internet: <b>preluare nume si link-ul fotografiei de profil din propriul cont de facebook</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>get my facebook details</b>".
+
+</td>
+<td>
+    Afisare nume si link fotografie din contul de facebook.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+
+
+<tr>
 <td>15</td>
 <td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
