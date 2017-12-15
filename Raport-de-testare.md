@@ -182,6 +182,45 @@
 </tr>
 
 <tr>
+<td>9</td>
+<td>
+    Funcții de control aplicații: <b>dechiderea aplicației Music Player</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+3. Rostirea comenzii vocale "<b>open music player</b>".
+
+</td>
+<td>
+    Aplicația Music Player este deschisă.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
+
+<tr>
+<td>10</td>
+<td>
+    Funcții de control aplicații: <b>dechiderea aplicației Music Player</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>open music player</b>".
+3. Rostirea comenzii vocale "<b>open music player</b>".
+
+
+</td>
+<td>
+    Două aplicații Music Player sunt deschise succesiv.
+</td>
+<td>
+    [N/A]
+</td>
+</tr>
+
+<tr>
 <td>15</td>
 <td>
     Nicio comandă vocală nu este introdusă timp de 5 minute.
