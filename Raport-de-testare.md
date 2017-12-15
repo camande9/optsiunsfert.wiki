@@ -114,7 +114,7 @@
 </td>
 <td>
     1. Rularea programului. </br>
-    2. Rostirea comenzii vocale "<b>open file manager</b>".
+    2. Rostirea comenzii vocale "<b>open file manager</b>". </br>
 3. Rostirea comenzii vocale "<b>open file manager</b>".
 
 </td>
@@ -133,7 +133,7 @@
 </td>
 <td>
     1. Rularea programului. </br>
-    2. Rostirea comenzii vocale "<b>open file manager</b>".
+    2. Rostirea comenzii vocale "<b>open file manager</b>". </br>
 3. Rostirea comenzii vocale "<b>close file manager</b>".
 
 </td>
@@ -170,7 +170,7 @@
 </td>
 <td>
     1. Rularea programului. <br>
-3. Rostirea comenzii vocale "<b>close file manager</b>".
+2. Rostirea comenzii vocale "<b>close file manager</b>".
 
 </td>
 <td>
