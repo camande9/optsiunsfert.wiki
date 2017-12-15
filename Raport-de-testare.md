@@ -113,13 +113,13 @@
     Funcții de control aplicații: <b>deschidere două instanțe File Manager</b>
 </td>
 <td>
-    1. Rularea programului. <br>
+    1. Rularea programului. </br>
     2. Rostirea comenzii vocale "<b>open file manager</b>".
 3. Rostirea comenzii vocale "<b>open file manager</b>".
 
 </td>
 <td>
-    Două aplicații File Manage sunt deschise.
+    Două aplicații File Manager sunt deschise.
 </td>
 <td>
     Nu
@@ -132,7 +132,7 @@
     Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
 </td>
 <td>
-    1. Rularea programului. <br>
+    1. Rularea programului. </br>
     2. Rostirea comenzii vocale "<b>open file manager</b>".
 3. Rostirea comenzii vocale "<b>close file manager</b>".
 
@@ -151,8 +151,8 @@
     Funcții de control aplicații: <b>închiderea aplicației File Manager</b>.
 </td>
 <td>
-    1. Rularea programului. <br>
-3. Rostirea comenzii vocale "<b>close file manager</b>".
+    1. Rularea programului. </br>
+2. Rostirea comenzii vocale "<b>close file manager</b>".
 
 </td>
 <td>
