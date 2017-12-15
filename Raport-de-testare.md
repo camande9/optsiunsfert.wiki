@@ -92,18 +92,37 @@
 <tr>
 <td>5</td>
 <td>
-    Funcții de sistem: <b>afișarea conexiunii la Internet și a adresei IP</b>.
+    Funcții de control aplicații: <b>deschidere File Manager</b>.
 </td>
 <td>
     1. Rularea programului. <br>
-    2. Rostirea comenzii vocale "<b>connection</b>".
+    2. Rostirea comenzii vocale "<b>open file manager</b>".
 
 </td>
 <td>
-    Textul "Connected to <IP>" este afișat.
+    File Manager este deschis.
 </td>
 <td>
     Da
+</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>
+    Funcții de control aplicații: <b>deschidere File Manager</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+    2. Rostirea comenzii vocale "<b>open file manager</b>".
+3. Rostirea comenzii vocale "<b>open file manager</b>".
+
+</td>
+<td>
+    Două aplicații File Manage sunt deschise.
+</td>
+<td>
+    Nu
 </td>
 </tr>
 
