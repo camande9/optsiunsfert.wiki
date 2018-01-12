@@ -177,7 +177,7 @@
     Aplicația Music Player este deschisă.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -196,7 +196,7 @@
     Două aplicații Music Player sunt deschise succesiv.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -215,7 +215,7 @@
     Aplicația Music Player este deschisă, iar la rostirea celei de-a doua comenzi este închisă.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -233,7 +233,7 @@
     Nicio acțiune nu este executată și programul continuă să meargă fără erori.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -251,7 +251,7 @@
     Firefox este deschis.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -270,7 +270,7 @@
     Două browsere sunt deschise succesiv.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -289,7 +289,7 @@
     Firefox este deschis, iar la rostirea celei de-a doua comenzi este închis.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -307,7 +307,7 @@
     Nicio acțiune nu este executată și programul continuă să meargă fără erori.
 </td>
 <td>
-    [N/A]
+    Da
 </td>
 </tr>
 
@@ -446,14 +446,14 @@
 </td>
 <td>
     1. Rularea programului. <br>
-2. Rostirea comenzii vocale "<b>song number</b>".
+2. Rostirea comenzii vocale "<b>song number</b>", unde song_number există.
 
 </td>
 <td>
     Redarea unui videoclip.
 </td>
 <td>
-    Nu
+    Da
 </td>
 </tr>
 
@@ -654,6 +654,43 @@
     Da
 </td>
 </tr>
+
+<tr>
+<td>36</td>
+<td>
+    Rostirea unei comenzi care nu exista.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>blabla</b>".
+
+</td>
+<td>
+    Nu este afișat niciun output.
+</td>
+<td>
+    Nu
+</td>
+</tr>
+
+<tr>
+<td>37</td>
+<td>
+    Funcții de navigare pe internet: <b>redarea unui videoclip pe youtube dintr-o lista prestabilita</b>.
+</td>
+<td>
+    1. Rularea programului. <br>
+2. Rostirea comenzii vocale "<b>song_number</b>", unde song_number nu există.
+
+</td>
+<td>
+    Nu este luată nicio acțiune.
+</td>
+<td>
+    Da
+</td>
+</tr>
+
 </table>
 <html>
 
